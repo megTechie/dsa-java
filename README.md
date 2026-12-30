@@ -5,7 +5,7 @@ A collection of DSA problems solved in Java, documenting my problem-solving jour
 This repository is regularly updated with new solutions and previously solved problems as I revise each topic.
 
 ## LeetCode
-[My LeetCode Profile: megTechie](https://leetcode.com/u/megTechie/)
+[megTechie](https://leetcode.com/u/megTechie/)
 
 ## Topics
 
