@@ -9,4 +9,5 @@ This repository is regularly updated with new solutions and previously solved pr
 
 ## Topics
 
-* Binary Tree (In Progress)
+* Binary Tree 
+* Binary Search Tree (In Progress)
